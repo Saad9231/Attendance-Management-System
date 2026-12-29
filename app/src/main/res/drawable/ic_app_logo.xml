@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Outer Hexagon -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M50,6L87,27V73L50,94L13,73V27L50,6Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#22D3EE" />
+    <!-- Inner Checkmark -->
+    <path
+        android:fillColor="@color/transparent"
+        android:pathData="M33,50L44,61L67,38"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
