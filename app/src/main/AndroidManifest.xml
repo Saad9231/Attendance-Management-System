@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:extractNativeLibs="false"
+        android:icon="@drawable/attendance_pro_logo_professional"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/attendance_pro_logo_professional"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AttendanceManagementSystem">
+
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.LoginActivity" />
+        <activity android:name=".activities.SignUpActivity" />
+        <activity android:name=".activities.RegistrationActivity" />
+        <activity android:name=".activities.ForgotPasswordActivity" />
+
+        <activity android:name=".activities.TeacherDashboardActivity" />
+        <activity android:name=".activities.TakeAttendanceActivity" />
+        <activity android:name=".activities.QrDisplayActivity" />
+        <activity android:name=".activities.StudentMainActivity" />
+        <activity android:name=".activities.StudentScanActivity" />
+        <activity android:name=".activities.VerifyAttendanceActivity" />
+        <activity android:name=".activities.AdminDashboardActivity" />
+        <activity android:name=".activities.StudentManagementActivity" />
+        <activity android:name=".activities.StudentRegistrationActivity" />
+        <activity android:name=".activities.FaceVerificationActivity" />
+        <activity android:name=".activities.ReportsActivity" />
+        <activity android:name=".activities.AttendanceHistoryActivity" />
+        <activity android:name=".activities.TeacherManagementActivity" />
+        <activity android:name=".activities.ClassSubjectManagementActivity" />
+
+    </application>
+
+</manifest>
